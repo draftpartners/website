@@ -46,8 +46,10 @@ html { scroll-padding-top: 72px; }
 /* Older pages (help, legal, product) that load site.css */
 .shell .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .button--partner { background: var(--ink); color: var(--bg); }
+.button--ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
 @media (hover: hover) and (pointer: fine) {
   .button--partner:hover { background: #dfe8d6; }
+  .button--ghost:hover { background: transparent; box-shadow: inset 0 0 0 1px var(--accent); color: var(--accent); }
 }
 .shell .prose { padding-top: calc(4rem + 72px); overflow-wrap: anywhere; }
 .shell .hero__left { justify-content: flex-end; padding-top: 96px; }
