@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1f10">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Demand Chain Analyzer für Business Central – Draft Partners</title>
+  <meta name="description" content="Der Demand Chain Analyzer zeigt in jeder Business-Central-Auftragszeile, ob der Bedarf rechtzeitig und vollständig gedeckt ist – über Fertigung, Einkauf und Lager hinweg.">
+  <link rel="canonical" href="https://draftpartners.at/de/produkte/demand-chain-analyzer.html">
+  <link rel="alternate" hreflang="de" href="https://draftpartners.at/de/produkte/demand-chain-analyzer.html">
+  <link rel="alternate" hreflang="en" href="https://draftpartners.at/en/products/demand-chain-analyzer.html">
+  <link rel="alternate" hreflang="x-default" href="https://draftpartners.at/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Draft Partners">
+  <meta property="og:locale" content="de_AT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:title" content="Demand Chain Analyzer für Business Central – Draft Partners">
+  <meta property="og:description" content="Sehen Sie in jeder Auftragszeile, ob der Bedarf rechtzeitig und vollständig gedeckt ist.">
+  <meta property="og:url" content="https://draftpartners.at/de/produkte/demand-chain-analyzer.html">
+  <meta property="og:image" content="https://draftpartners.at/brand/logo-216.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Demand Chain Analyzer","applicationCategory":"BusinessApplication","operatingSystem":"Microsoft Dynamics 365 Business Central","url":"https://draftpartners.at/de/produkte/demand-chain-analyzer.html","inLanguage":"de","description":"Zeigt in jedem Beleg und in jeder Belegzeile von Business Central, ob der Bedarf rechtzeitig und vollständig gedeckt ist, über Fertigung, Einkauf und Lager hinweg.","publisher":{"@type":"Organization","name":"Draft Partners GmbH","url":"https://draftpartners.at/"}}
+  </script>
+  <link rel="preload" href="/assets/fonts/ClashGrotesk-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v=3">
+  <link rel="stylesheet" href="/assets/shell.css?v=3">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="shell">
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  <header class="topbar is-solid">
+    <a class="topbar__logo" href="/de/" aria-label="Draft Partners, Startseite"><img src="/brand/logo-light.svg" width="56" height="56" alt=""></a>
+    <button class="topbar__menu" type="button" aria-expanded="false" aria-controls="site-nav" data-menu>Menü</button>
+    <nav id="site-nav" aria-label="Hauptmenü">
+      <a href="/de/produkte.html" aria-current="page">Produkte</a>
+      <a href="/de/partner.html">Partner</a>
+      <a href="/de/ueber-uns.html">Über uns</a>
+      <a href="/de/kontakt.html">Kontakt</a>
+      <a class="topbar__lang" href="/en/products/demand-chain-analyzer.html" hreflang="en" lang="en" aria-label="English">EN</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="hero">
+      <div class="hero__left">
+        <div class="hero__text">
+          <h1 class="lines">
+            <span class="line"><span data-line style="--i:0" translate="no">Demand Chain Analyzer</span></span>
+            <span class="line"><span data-line style="--i:1">für Business Central</span></span>
+          </h1>
+          <p class="lead" data-load style="--d:420ms">Sehen Sie in jedem Auftrag und jeder Auftragszeile, ob der Bedarf rechtzeitig und vollständig gedeckt ist – über Fertigung, Einkauf und Lager hinweg.</p>
+          <div class="hero__actions" data-load style="--d:480ms">
+            <a class="button" href="#kontakt">Demo anfragen</a>
+            <a class="button button--partner" href="/de/partner.html">Partner werden</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__right" id="kette">
+        <section class="chain" data-ui data-chain aria-label="Beispiel einer Bedarfskette zum Ausprobieren">
+          <div class="chain__head">
+            <span class="ui-title">Bedarfskette · VA-1042 · Zeile 10000</span>
+            <span class="ui-muted">Beispiel – Zeile wählen und ändern</span>
+          </div>
+          <ul class="chain__tree" data-tree></ul>
+          <noscript><p class="chain__noscript">Für das interaktive Beispiel bitte JavaScript aktivieren.</p></noscript>
+          <div class="chain__controls">
+            <p class="chain__selected" data-selected>Einkaufsbestellung EB-5521</p>
+            <label for="node-date" data-date-wrap><span data-date-label>Wareneingang</span>
+              <input id="node-date" name="node-date" type="date" min="2026-10-01" max="2026-12-31">
+            </label>
+            <label for="node-qty">Menge (Stk)
+              <input id="node-qty" name="node-qty" type="number" inputmode="numeric" min="0" max="500" step="5">
+            </label>
+            <div class="chain__readout" data-readout aria-live="polite">
+              <span>Zeile 10000: <span class="status" data-line-status data-c="green">In Bearbeitung</span></span>
+              <span>Beleg VA-1042: <span class="status" data-doc-status data-c="green">In Bearbeitung</span></span>
+              <button class="chain__reset" type="button">Zurücksetzen</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <section class="section showcase" aria-labelledby="h-zeile">
+      <h2 id="h-zeile" data-reveal>Im Beleg und in jeder Zeile</h2>
+
+      <div class="state">
+        <p class="state__word" data-reveal>Neu</p>
+        <div class="row" data-ui data-reveal style="--i:1">
+          <table>
+            <thead><tr><th>Nr.</th><th>Beschreibung</th><th class="num">Menge</th><th>Warenausg.-Datum</th><th>Bedarf Status</th></tr></thead>
+            <tbody><tr><td>SG-200</td><td>Steuergerät</td><td class="num">40</td><td>13.11.2026</td><td><span class="status" data-c="none">&nbsp;</span></td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="state">
+        <p class="state__word" data-reveal>Berechnen</p>
+        <div class="row" data-ui data-reveal data-live-row style="--i:1">
+          <table>
+            <thead><tr><th>Nr.</th><th>Beschreibung</th><th class="num">Menge</th><th>Warenausg.-Datum</th><th>Bedarf Status</th></tr></thead>
+            <tbody><tr class="is-hover"><td>SG-200</td><td>Steuergerät</td><td class="num">40</td><td>13.11.2026</td><td><span class="status" data-c="none">&nbsp;</span></td></tr></tbody>
+          </table>
+          <div class="row__actions">
+            <button class="primary" type="button" data-calc>Berechne Bedarfskette</button>
+            <button type="button" onclick="document.getElementById('kette').scrollIntoView({ behavior: 'smooth' })">Öffne Bedarfskette</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="state">
+        <p class="state__word" data-reveal>Beleg</p>
+        <div class="row doc" data-ui data-reveal data-doc-result style="--i:1">
+          <dl class="doc__head">
+            <div><dt>Nr.</dt><dd>VA-1042</dd></div>
+            <div><dt>Debitor</dt><dd>D-10000 Musterkunde</dd></div>
+            <div><dt>Warenausg.-Datum</dt><dd>13.11.2026</dd></div>
+            <div><dt>Bedarf Status</dt><dd><span class="status" data-c="none" data-set="yellow|Datumsabweichung">&nbsp;</span></dd></div>
+          </dl>
+          <table>
+            <thead><tr><th>Zeile</th><th>Nr.</th><th>Beschreibung</th><th class="num">Menge</th><th>Bedarf Status</th></tr></thead>
+            <tbody>
+              <tr><td>10000</td><td>SG-200</td><td>Steuergerät</td><td class="num">40</td><td><span class="status" data-c="none" data-set="yellow|Datumsabweichung">&nbsp;</span></td></tr>
+              <tr><td>20000</td><td>ZB-10</td><td>Zubehörset</td><td class="num">40</td><td><span class="status" data-c="none" data-set="green|Auf Lager">&nbsp;</span></td></tr>
+              <tr><td>30000</td><td>KS-05</td><td>Kabelsatz</td><td class="num">80</td><td><span class="status" data-c="none" data-set="green|In Bearbeitung">&nbsp;</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <figure class="band" data-reveal>
+      <div class="band__frame"><img src="/assets/modern-warehouse-with-pallet-rack-storage-system.jpg" width="1920" height="1496" alt="Große Lagerhalle mit orangefarbenen Palettenregalen, Paletten am Boden und einem Stapler" loading="lazy" decoding="async"></div>
+      <figcaption>Hier entscheidet sich, ob ein Termin hält: zwischen Wareneingang, Lager und Fertigung.</figcaption>
+    </figure>
+
+    <section class="fields" aria-labelledby="h-wie">
+      <div class="field">
+        <h2 id="h-wie">So entsteht der Status</h2>
+        <div class="card" data-ui data-reveal>
+          <span class="ui-title">VA-1042 · Zeile 10000</span>
+          <dl><dt>Artikel</dt><dd>SG-200</dd><dt>Menge</dt><dd>40 Stk</dd><dt>Warenausgang</dt><dd>13.11.2026</dd><dt>Status</dt><dd>–</dd></dl>
+        </div>
+        <p class="clause">Zuerst die Zeile aus dem Auftrag.</p>
+      </div>
+      <div class="field">
+        <div class="card" data-ui data-reveal style="--i:1">
+          <span class="ui-title">VA-1042 · Zeile 10000</span>
+          <dl><dt>Gedeckt durch</dt><dd>FA-3077</dd><dt>Komponente</dt><dd>LP-80 ← EB-5521</dd><dt>Komponente</dt><dd>GH-50 ← Lager</dd><dt>Status</dt><dd>–</dd></dl>
+        </div>
+        <p class="clause">Dann jeden Bedarf bis zur Quelle.</p>
+      </div>
+      <div class="field">
+        <div class="card" data-ui data-reveal style="--i:2">
+          <span class="ui-title">EB-5521 · LP-80</span>
+          <dl><dt>Bedarf</dt><dd>06.11.2026</dd><dt>Wareneingang</dt><dd>09.11.2026</dd><dt>Menge</dt><dd>40 Stk</dd><dt>Status</dt><dd><span class="status" data-c="yellow">Datumsabweichung</span></dd></dl>
+        </div>
+        <p class="clause">Dann jedes Ende der Kette bewerten.</p>
+      </div>
+      <div class="field">
+        <div class="card" data-ui data-reveal style="--i:3">
+          <span class="ui-title">VA-1042 · Beleg</span>
+          <dl><dt>Zeile 10000</dt><dd><span class="status" data-c="yellow">Datumsabweichung</span></dd><dt>Zeile 20000</dt><dd><span class="status" data-c="green">Auf Lager</span></dd><dt>Belegstatus</dt><dd><span class="status" data-c="yellow">Datumsabweichung</span></dd></dl>
+        </div>
+        <p class="clause">Zuletzt erhält der Beleg den kritischsten Status.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-status">
+      <div class="statuses">
+      <div class="list">
+        <h2 id="h-status" data-reveal>Die Status im Überblick</h2>
+        <ul class="list__group" data-reveal>
+          <li>Rot</li>
+          <li class="list__row"><span class="status" data-c="red">Keine Versorgung</span><span class="list__value">Bedarf ohne Beschaffung</span></li>
+          <li class="list__row"><span class="status" data-c="red">Storno (Kein Bedarf)</span><span class="list__value">Planung schlägt Storno vor</span></li>
+          <li class="list__row"><span class="status" data-c="red">Warnung</span><span class="list__value">Kritische Kombination, z. B. ungedeckte Komponente</span></li>
+        </ul>
+        <ul class="list__group" data-reveal>
+          <li>Gelb</li>
+          <li class="list__row"><span class="status" data-c="yellow">Datumsabweichung</span><span class="list__value">Beschaffung nach dem Bedarfsdatum</span></li>
+          <li class="list__row"><span class="status" data-c="yellow">Fehlende Menge</span><span class="list__value">Nur teilweise gedeckt</span></li>
+          <li class="list__row"><span class="status" data-c="yellow">Datum &amp; Menge</span><span class="list__value">Verspätet und nur teilweise gedeckt</span></li>
+          <li class="list__row"><span class="status" data-c="yellow">In Planung</span><span class="list__value">Gedeckt über Planungszeilen</span></li>
+          <li class="list__row"><span class="status" data-c="yellow">In Transit</span><span class="list__value">Ware zwischen Lagerorten</span></li>
+        </ul>
+        <ul class="list__group" data-reveal>
+          <li>Grün</li>
+          <li class="list__row"><span class="status" data-c="green">Bereit</span><span class="list__value">Reserviert, noch nicht gestartet</span></li>
+          <li class="list__row"><span class="status" data-c="green">In Bearbeitung</span><span class="list__value">Beschaffung läuft</span></li>
+          <li class="list__row"><span class="status" data-c="green">Auf Lager</span><span class="list__value">Aus dem Lagerbestand gedeckt</span></li>
+        </ul>
+        <ul class="list__group" data-reveal>
+          <li>Schwarz</li>
+          <li class="list__row"><span class="status" data-c="black">Erledigt</span><span class="list__value">Vollständig geliefert</span></li>
+          <li class="list__row"><span class="status" data-c="black">Nicht ermittelbar</span><span class="list__value">Keine Dispositionsmethode</span></li>
+        </ul>
+      </div>
+      <figure class="figure" data-reveal>
+        <img src="/assets/pick-and-place-internals-of-surface-mount.jpg" width="1322" height="1138" alt="Bestückungsautomat in der Elektronikfertigung: Bestückkopf über Bauteilträgern, davor die Bauteilzuführungen" loading="lazy" decoding="async">
+        <figcaption>Ein Bauteil fehlt, und die ganze Serie wartet.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section class="about" aria-labelledby="h-brief">
+      <article class="letter" data-reveal>
+        <h2 id="h-brief">Warum es den Analyzer gibt</h2>
+        <p>In fast jedem Business-Central-Projekt kommt dieselbe Frage: Wird dieser Auftrag rechtzeitig fertig?</p>
+        <p>Die Antwort steckt in Reservierungen und Auftragsverfolgung, verteilt über Verkauf, Fertigung, Einkauf und Lager. Wer sie sucht, klickt sich durch ein Dutzend Belege.</p>
+        <p>Der Demand Chain Analyzer folgt diesen Verknüpfungen bis zur Quelle und schreibt das Ergebnis dorthin, wo Sie ohnehin arbeiten: <mark>in den Beleg und in jede Belegzeile</mark>.</p>
+        <p>Draft Partners habe ich gegründet, damit aus solchen Ideen Produkte werden. Wenn Sie den Analyzer in Ihrer Umgebung testen möchten, schreiben Sie mir.</p>
+        <div class="letter__signoff">
+          <p class="letter__sign">Thomas Mauser</p>
+          <p class="letter__role">Gründer, Draft Partners GmbH</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="kontakt" aria-labelledby="h-kontakt">
+      <div class="contact" data-reveal>
+        <h2 id="h-kontakt"><span class="soft">Selbst ausprobieren?</span><span>Schreiben Sie uns.</span></h2>
+        <form data-contact action="mailto:support@draftpartners.at" method="post" enctype="text/plain">
+          <label class="sr-only" for="email">Ihre E-Mail-Adresse</label>
+          <input id="email" name="email" type="email" autocomplete="email" spellcheck="false" required placeholder="z. B. name@firma.at">
+          <button type="submit" aria-label="Anfrage per E-Mail vorbereiten">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </button>
+        </form>
+        <p class="contact__note">Ihr E-Mail-Programm öffnet sich mit einer vorbereiteten Nachricht. Wir antworten in der Regel innerhalb von zwei Werktagen.</p>
+        <dl>
+          <dt>E-Mail</dt><dd><a href="mailto:support@draftpartners.at">support@draftpartners.at</a></dd>
+          <dt>Website</dt><dd>draftpartners.at</dd>
+          <dt>Sitz</dt><dd>Deutschlandsberg, Österreich</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="endbar">
+    <div class="endbar__row">
+      <p>© 2026 Draft Partners GmbH · Bildnachweis im <a href="/de/impressum.html#bildnachweis">Impressum</a></p>
+      <nav aria-label="Rechtliches und Hilfe">
+        <ul>
+          <li><a href="/de/hilfe.html">Hilfe</a></li>
+          <li><a href="/de/support.html">Support</a></li>
+          <li><a href="/de/impressum.html">Impressum</a></li>
+          <li><a href="/de/datenschutz.html">Datenschutz</a></li>
+          <li><a href="/de/eula.html">EULA</a></li>
+        </ul>
+      </nav>
+      <p>Österreich <span data-time>CET</span></p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=2" defer></script>
+  <script src="/assets/site.js?v=2" defer></script>
+</body>
+</html>

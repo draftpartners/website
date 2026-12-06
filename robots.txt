@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /experiments/
+
+Sitemap: https://draftpartners.at/sitemap.xml
