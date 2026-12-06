@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1f10">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Demand Chain Analyzer for Business Central – Draft Partners</title>
+  <meta name="description" content="The Demand Chain Analyzer shows in every Business Central order line whether the demand is covered on time and in full, across production, purchasing and stock.">
+  <link rel="canonical" href="https://draftpartners.at/en/products/demand-chain-analyzer.html">
+  <link rel="alternate" hreflang="en" href="https://draftpartners.at/en/products/demand-chain-analyzer.html">
+  <link rel="alternate" hreflang="de" href="https://draftpartners.at/de/produkte/demand-chain-analyzer.html">
+  <link rel="alternate" hreflang="x-default" href="https://draftpartners.at/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Draft Partners">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="de_AT">
+  <meta property="og:title" content="Demand Chain Analyzer for Business Central – Draft Partners">
+  <meta property="og:description" content="See in every order line whether the demand is covered on time and in full.">
+  <meta property="og:url" content="https://draftpartners.at/en/products/demand-chain-analyzer.html">
+  <meta property="og:image" content="https://draftpartners.at/brand/logo-216.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Demand Chain Analyzer","applicationCategory":"BusinessApplication","operatingSystem":"Microsoft Dynamics 365 Business Central","url":"https://draftpartners.at/en/products/demand-chain-analyzer.html","inLanguage":"en","description":"Shows in every document and document line of Business Central whether the demand is covered on time and in full, across production, purchasing and stock.","publisher":{"@type":"Organization","name":"Draft Partners GmbH","url":"https://draftpartners.at/"}}
+  </script>
+  <link rel="preload" href="/assets/fonts/ClashGrotesk-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v=3">
+  <link rel="stylesheet" href="/assets/shell.css?v=3">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="shell">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar is-solid">
+    <a class="topbar__logo" href="/en/" aria-label="Draft Partners, home"><img src="/brand/logo-light.svg" width="56" height="56" alt=""></a>
+    <button class="topbar__menu" type="button" aria-expanded="false" aria-controls="site-nav" data-menu>Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/en/products.html" aria-current="page">Products</a>
+      <a href="/en/partners.html">Partners</a>
+      <a href="/en/about.html">About</a>
+      <a href="/en/contact.html">Contact</a>
+      <a class="topbar__lang" href="/de/produkte/demand-chain-analyzer.html" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="hero">
+      <div class="hero__left">
+        <div class="hero__text">
+          <h1 class="lines">
+            <span class="line"><span data-line style="--i:0" translate="no">Demand Chain Analyzer</span></span>
+            <span class="line"><span data-line style="--i:1">for Business Central</span></span>
+          </h1>
+          <p class="lead" data-load style="--d:420ms">See in every order and order line whether the demand is covered on time and in full, across production, purchasing and stock.</p>
+          <div class="hero__actions" data-load style="--d:480ms">
+            <a class="button" href="#contact">Request a demo</a>
+            <a class="button button--partner" href="/en/partners.html">Become a partner</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__right" id="kette">
+        <section class="chain" data-ui data-chain aria-label="Example of a demand chain to try out">
+          <div class="chain__head">
+            <span class="ui-title">Demand chain · SO-1042 · line 10000</span>
+            <span class="ui-muted">Example – select a node and change it</span>
+          </div>
+          <ul class="chain__tree" data-tree></ul>
+          <noscript><p class="chain__noscript">Please enable JavaScript for the interactive example.</p></noscript>
+          <div class="chain__controls">
+            <p class="chain__selected" data-selected>Purchase order PUR-5521</p>
+            <label for="node-date" data-date-wrap><span data-date-label>Receipt</span>
+              <input id="node-date" name="node-date" type="date" min="2026-10-01" max="2026-12-31">
+            </label>
+            <label for="node-qty">Quantity (pcs)
+              <input id="node-qty" name="node-qty" type="number" inputmode="numeric" min="0" max="500" step="5">
+            </label>
+            <div class="chain__readout" data-readout aria-live="polite">
+              <span>Line 10000: <span class="status" data-line-status data-c="green">In progress</span></span>
+              <span>Document SO-1042: <span class="status" data-doc-status data-c="green">In progress</span></span>
+              <button class="chain__reset" type="button">Reset</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <section class="section showcase" aria-labelledby="h-zeile">
+      <h2 id="h-zeile" data-reveal>In the document and in every line</h2>
+
+      <div class="state">
+        <p class="state__word" data-reveal>New</p>
+        <div class="row" data-ui data-reveal style="--i:1">
+          <table>
+            <thead><tr><th>No.</th><th>Description</th><th class="num">Quantity</th><th>Shipment date</th><th>Demand status</th></tr></thead>
+            <tbody><tr><td>CU-200</td><td>Control unit</td><td class="num">40</td><td>13 Nov 2026</td><td><span class="status" data-c="none">&nbsp;</span></td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="state">
+        <p class="state__word" data-reveal>Calculate</p>
+        <div class="row" data-ui data-reveal data-live-row style="--i:1">
+          <table>
+            <thead><tr><th>No.</th><th>Description</th><th class="num">Quantity</th><th>Shipment date</th><th>Demand status</th></tr></thead>
+            <tbody><tr class="is-hover"><td>CU-200</td><td>Control unit</td><td class="num">40</td><td>13 Nov 2026</td><td><span class="status" data-c="none">&nbsp;</span></td></tr></tbody>
+          </table>
+          <div class="row__actions">
+            <button class="primary" type="button" data-calc>Calculate demand chain</button>
+            <button type="button" onclick="document.getElementById('kette').scrollIntoView({ behavior: 'smooth' })">Open demand chain</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="state">
+        <p class="state__word" data-reveal>Document</p>
+        <div class="row doc" data-ui data-reveal data-doc-result style="--i:1">
+          <dl class="doc__head">
+            <div><dt>No.</dt><dd>SO-1042</dd></div>
+            <div><dt>Customer</dt><dd>C-10000 Sample Customer</dd></div>
+            <div><dt>Shipment date</dt><dd>13 Nov 2026</dd></div>
+            <div><dt>Demand status</dt><dd><span class="status" data-c="none" data-set="yellow|Date deviation">&nbsp;</span></dd></div>
+          </dl>
+          <table>
+            <thead><tr><th>Line</th><th>No.</th><th>Description</th><th class="num">Quantity</th><th>Demand status</th></tr></thead>
+            <tbody>
+              <tr><td>10000</td><td>CU-200</td><td>Control unit</td><td class="num">40</td><td><span class="status" data-c="none" data-set="yellow|Date deviation">&nbsp;</span></td></tr>
+              <tr><td>20000</td><td>AK-10</td><td>Accessory kit</td><td class="num">40</td><td><span class="status" data-c="none" data-set="green|In stock">&nbsp;</span></td></tr>
+              <tr><td>30000</td><td>CS-05</td><td>Cable set</td><td class="num">80</td><td><span class="status" data-c="none" data-set="green|In progress">&nbsp;</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <figure class="band" data-reveal>
+      <div class="band__frame"><img src="/assets/modern-warehouse-with-pallet-rack-storage-system.jpg" width="1920" height="1496" alt="Large warehouse with orange pallet racks, pallets on the floor and a forklift" loading="lazy" decoding="async"></div>
+      <figcaption>This is where a date holds or breaks: between goods receipt, warehouse and production.</figcaption>
+    </figure>
+
+    <section class="fields" aria-labelledby="h-wie">
+      <div class="field">
+        <h2 id="h-wie">How the status is built</h2>
+        <div class="card" data-ui data-reveal>
+          <span class="ui-title">SO-1042 · line 10000</span>
+          <dl><dt>Item</dt><dd>CU-200</dd><dt>Quantity</dt><dd>40 pcs</dd><dt>Shipment</dt><dd>13 Nov 2026</dd><dt>Status</dt><dd>–</dd></dl>
+        </div>
+        <p class="clause">First, the line from the order.</p>
+      </div>
+      <div class="field">
+        <div class="card" data-ui data-reveal style="--i:1">
+          <span class="ui-title">SO-1042 · line 10000</span>
+          <dl><dt>Covered by</dt><dd>PRO-3077</dd><dt>Component</dt><dd>PCB-80 ← PUR-5521</dd><dt>Component</dt><dd>HS-50 ← Stock</dd><dt>Status</dt><dd>–</dd></dl>
+        </div>
+        <p class="clause">Then every demand down to its source.</p>
+      </div>
+      <div class="field">
+        <div class="card" data-ui data-reveal style="--i:2">
+          <span class="ui-title">PUR-5521 · PCB-80</span>
+          <dl><dt>Demand</dt><dd>06 Nov 2026</dd><dt>Receipt</dt><dd>09 Nov 2026</dd><dt>Quantity</dt><dd>40 pcs</dd><dt>Status</dt><dd><span class="status" data-c="yellow">Date deviation</span></dd></dl>
+        </div>
+        <p class="clause">Then rate every end of the chain.</p>
+      </div>
+      <div class="field">
+        <div class="card" data-ui data-reveal style="--i:3">
+          <span class="ui-title">SO-1042 · Document</span>
+          <dl><dt>Line 10000</dt><dd><span class="status" data-c="yellow">Date deviation</span></dd><dt>Line 20000</dt><dd><span class="status" data-c="green">In stock</span></dd><dt>Document status</dt><dd><span class="status" data-c="yellow">Date deviation</span></dd></dl>
+        </div>
+        <p class="clause">Finally, the document takes the most critical status.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-status">
+      <div class="statuses">
+      <div class="list">
+        <h2 id="h-status" data-reveal>The statuses at a glance</h2>
+        <ul class="list__group" data-reveal>
+          <li>Red</li>
+          <li class="list__row"><span class="status" data-c="red">No supply</span><span class="list__value">Demand without any supply</span></li>
+          <li class="list__row"><span class="status" data-c="red">Cancel (no demand)</span><span class="list__value">Planning suggests cancelling</span></li>
+          <li class="list__row"><span class="status" data-c="red">Warning</span><span class="list__value">Critical combination, e.g. an uncovered component</span></li>
+        </ul>
+        <ul class="list__group" data-reveal>
+          <li>Yellow</li>
+          <li class="list__row"><span class="status" data-c="yellow">Date deviation</span><span class="list__value">Supply arrives after the demand date</span></li>
+          <li class="list__row"><span class="status" data-c="yellow">Missing quantity</span><span class="list__value">Only partly covered</span></li>
+          <li class="list__row"><span class="status" data-c="yellow">Date &amp; quantity</span><span class="list__value">Late and only partly covered</span></li>
+          <li class="list__row"><span class="status" data-c="yellow">Planned</span><span class="list__value">Covered by planning lines</span></li>
+          <li class="list__row"><span class="status" data-c="yellow">In transit</span><span class="list__value">Goods in transit between locations</span></li>
+        </ul>
+        <ul class="list__group" data-reveal>
+          <li>Green</li>
+          <li class="list__row"><span class="status" data-c="green">Ready</span><span class="list__value">Reserved, not yet started</span></li>
+          <li class="list__row"><span class="status" data-c="green">In progress</span><span class="list__value">Supply is on its way</span></li>
+          <li class="list__row"><span class="status" data-c="green">In stock</span><span class="list__value">Covered from stock</span></li>
+        </ul>
+        <ul class="list__group" data-reveal>
+          <li>Black</li>
+          <li class="list__row"><span class="status" data-c="black">Done</span><span class="list__value">Fully delivered</span></li>
+          <li class="list__row"><span class="status" data-c="black">Not determinable</span><span class="list__value">No planning method</span></li>
+        </ul>
+      </div>
+      <figure class="figure" data-reveal>
+        <img src="/assets/pick-and-place-internals-of-surface-mount.jpg" width="1322" height="1138" alt="Pick-and-place machine in electronics manufacturing: placement head above component reels, feeders in front" loading="lazy" decoding="async">
+        <figcaption>One part is missing and the whole batch waits.</figcaption>
+      </figure>
+      </div>
+    </section>
+
+    <section class="about" aria-labelledby="h-brief">
+      <article class="letter" data-reveal>
+        <h2 id="h-brief">Why the Analyzer exists</h2>
+        <p>In almost every Business Central project the same question comes up: will this order be ready on time?</p>
+        <p>The answer is hidden in reservations and order tracking, spread over sales, production, purchasing and stock. Anyone looking for it clicks through a dozen documents.</p>
+        <p>The Demand Chain Analyzer follows these links to the source and writes the result where you already work: <mark>in the document and in every document line</mark>.</p>
+        <p>I founded Draft Partners so that ideas like this become products. If you would like to try the Analyzer in your environment, write to me.</p>
+        <div class="letter__signoff">
+          <p class="letter__sign">Thomas Mauser</p>
+          <p class="letter__role">Founder, Draft Partners GmbH</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="h-kontakt">
+      <div class="contact" data-reveal>
+        <h2 id="h-kontakt"><span class="soft">Want to try it yourself?</span><span>Write to us.</span></h2>
+        <form data-contact action="mailto:support@draftpartners.at" method="post" enctype="text/plain">
+          <label class="sr-only" for="email">Your email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" spellcheck="false" required placeholder="e.g. name@company.com">
+          <button type="submit" aria-label="Prepare enquiry by email">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </button>
+        </form>
+        <p class="contact__note">Your email app opens with a prepared message. We usually answer within two business days.</p>
+        <dl>
+          <dt>Email</dt><dd><a href="mailto:support@draftpartners.at">support@draftpartners.at</a></dd>
+          <dt>Website</dt><dd>draftpartners.at</dd>
+          <dt>Registered office</dt><dd>Deutschlandsberg, Austria</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="endbar">
+    <div class="endbar__row">
+      <p>© 2026 Draft Partners GmbH · Image credits in the <a href="/en/imprint.html#bildnachweis">Imprint</a></p>
+      <nav aria-label="Legal and help">
+        <ul>
+          <li><a href="/en/help.html">Help</a></li>
+          <li><a href="/en/support.html">Support</a></li>
+          <li><a href="/en/imprint.html">Imprint</a></li>
+          <li><a href="/en/privacy.html">Privacy</a></li>
+          <li><a href="/en/eula.html">EULA</a></li>
+        </ul>
+      </nav>
+      <p>Austria <span data-time>CET</span></p>
+    </div>
+  </footer>
+
+  <script src="/assets/shell.js?v=2" defer></script>
+  <script src="/assets/site.js?v=2" defer></script>
+</body>
+</html>

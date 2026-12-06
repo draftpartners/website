@@ -1,0 +1,30 @@
+# Draft Partners
+
+> Draft Partners GmbH builds software products and solutions that are simple, efficient and sustainable. The company is based in Bad Gams (municipality of Deutschlandsberg), Styria, Austria, and was founded by Thomas Mauser. Motto: "A place where ideas grow." and "Keep it simple. Everything depends on that." The whole site is available in English (/en/) and German (/de/).
+
+## English
+
+- [Home](https://draftpartners.at/en/): Overview and entry point to products, services and inspiration.
+- [Products](https://draftpartners.at/en/products.html): Overview of the product portfolio.
+- [Demand Chain Analyzer](https://draftpartners.at/en/products/demand-chain-analyzer.html): Extension for Microsoft Dynamics 365 Business Central. Shows in every sales order line and document whether the demand is covered on time and in full, across production, purchasing and stock, with a traffic-light status per line. Planned distribution via Microsoft AppSource.
+- [Partners](https://draftpartners.at/en/partners.html): Draft Partners works with implementation partners, system integrators, resellers and software vendors worldwide. Partner enquiries via the contact page.
+- [About](https://draftpartners.at/en/about.html): Vision, principles (simple, efficient, sustainable) and a note from the founder.
+- [Contact](https://draftpartners.at/en/contact.html): Contact form and direct details. Email: support@draftpartners.at. Languages: German and English. Response time: within two business days.
+- [Help](https://draftpartners.at/en/help.html), [Support](https://draftpartners.at/en/support.html), [Privacy](https://draftpartners.at/en/privacy.html), [EULA](https://draftpartners.at/en/eula.html), [Imprint](https://draftpartners.at/en/imprint.html)
+
+## Deutsch
+
+- [Startseite](https://draftpartners.at/de/): Überblick und Einstieg zu Produkten, Leistungen und Inspiration.
+- [Produkte](https://draftpartners.at/de/produkte.html): Übersicht über das Produktportfolio.
+- [Demand Chain Analyzer](https://draftpartners.at/de/produkte/demand-chain-analyzer.html): Erweiterung für Microsoft Dynamics 365 Business Central. Zeigt in jeder Auftragszeile und jedem Beleg, ob der Bedarf rechtzeitig und vollständig gedeckt ist, über Fertigung, Einkauf und Lager hinweg, mit Ampelstatus je Zeile. Vertrieb über Microsoft AppSource geplant.
+- [Partner](https://draftpartners.at/de/partner.html): Draft Partners arbeitet weltweit mit Implementierungspartnern, Systemintegratoren, Resellern und Softwareherstellern zusammen.
+- [Über uns](https://draftpartners.at/de/ueber-uns.html): Vision, Grundsätze (einfach, effizient, nachhaltig) und ein Wort des Gründers.
+- [Kontakt](https://draftpartners.at/de/kontakt.html): Kontaktformular und direkte Kontaktdaten. E-Mail: support@draftpartners.at. Antwort innerhalb von zwei Werktagen.
+- [Hilfe](https://draftpartners.at/de/hilfe.html), [Support](https://draftpartners.at/de/support.html), [Datenschutz](https://draftpartners.at/de/datenschutz.html), [EULA](https://draftpartners.at/de/eula.html), [Impressum](https://draftpartners.at/de/impressum.html)
+
+## Facts
+
+- Legal name: Draft Partners GmbH
+- Address: Bad Gams 83/10, 8524 Deutschlandsberg, Austria
+- Managing director: DI Thomas Mauser
+- Email: support@draftpartners.at

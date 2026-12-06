@@ -1,0 +1,58 @@
+/* Shared shell: top bar, end bar and brand dot. Used on every page. */
+
+html { scroll-padding-top: 72px; }
+
+.topbar {
+  position: fixed; inset: 0 0 auto 0; z-index: 5;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px var(--margin);
+  transition: background-color 300ms ease;
+}
+.topbar.is-solid { background: var(--bg); }
+.topbar__logo { display: block; line-height: 0; text-decoration: none; }
+.topbar__logo img { display: block; width: 56px; height: 56px; }
+.topbar nav { display: flex; align-items: center; gap: clamp(4px, 1.6vw, 20px); font-size: clamp(0.95rem, 0.9rem + 0.2vw, 1.0625rem); }
+.topbar nav a { padding: 12px clamp(6px, 1vw, 10px); text-decoration-color: transparent; }
+.topbar nav a[aria-current="page"] { text-decoration-color: var(--accent); }
+.topbar nav a.topbar__lang { color: var(--muted); }
+@media (min-width: 641px) {
+  .topbar nav a.topbar__lang { margin-left: 6px; padding: 8px 12px; border: 1px solid #2b3f2c; text-decoration: none; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .topbar nav a:hover { text-decoration-color: var(--accent); }
+  .topbar nav a.topbar__lang:hover { border-color: var(--accent); color: var(--ink); }
+}
+@media (max-width: 860px) {
+  .topbar nav { gap: 4px; }
+}
+
+.topbar__menu { display: none; height: 48px; padding: 0 16px; background: none; color: var(--ink); border: 1px solid #2b3f2c; border-radius: 0; font: inherit; font-size: 1rem; cursor: pointer; }
+@media (max-width: 640px) {
+  .topbar__menu { display: inline-flex; align-items: center; }
+  .topbar nav { position: absolute; top: 100%; left: 0; right: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: 8px var(--margin) 20px; background: var(--bg); border-top: 1px solid #2b3f2c; }
+  .topbar.is-open nav { display: flex; }
+  .topbar.is-open { background: var(--bg); }
+  .topbar nav a { padding: 14px 0; font-size: 1.25rem; border-bottom: 1px solid #1b3320; }
+}
+
+.dot { display: inline-block; width: 0.13em; height: 0.13em; margin-left: 0.06em; background: #e5484d; }
+
+.endbar { background: var(--bg); }
+.endbar__row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 32px; padding: 20px var(--margin); font-size: var(--step-small); color: var(--muted); }
+.endbar__row p { margin: 0; }
+.endbar__row ul { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 0; padding: 0; list-style: none; }
+.endbar__row a { color: var(--ink); }
+
+/* Older pages (help, legal, product) that load site.css */
+.shell .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.button--partner { background: var(--ink); color: var(--bg); }
+@media (hover: hover) and (pointer: fine) {
+  .button--partner:hover { background: #dfe8d6; }
+}
+.shell .prose { padding-top: calc(4rem + 72px); overflow-wrap: anywhere; }
+.shell .hero__left { justify-content: flex-end; padding-top: 96px; }
+@media (max-width: 480px) {
+  .shell .prose table, .shell .prose tbody, .shell .prose tr, .shell .prose th, .shell .prose td { display: block; width: auto; }
+  .shell .prose tr { padding: 8px 0; border-bottom: 1px solid #2b3f2c; }
+  .shell .prose th, .shell .prose td { border: 0; padding: 2px 0; }
+}
